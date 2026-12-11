@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lo2ma.surge.sh/sitemap.xml
