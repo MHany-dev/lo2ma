@@ -3,10 +3,31 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>LO2MA quizzes — نسخة تجريبية</title>
+<title>LO2MA quizzes — لعبة أسئلة كورة أونلاين مع أصحابك</title>
+<meta name="description" content="LO2MA quizzes: لعبة أسئلة كرة قدم لـ 2 إلى 10 لاعبين. 11 بطولة من الدوري المصري وكأس العالم ودوري أبطال أوروبا، وأسئلة عن اللاعبين وأسئلة عامة، نقطة لكل إجابة صحيحة، شات بين اللاعبين، عربي وإنجليزي، وضع ليلي ونهاري." />
+<meta name="keywords" content="LO2MA quizzes, أسئلة كورة, كويز كرة قدم, لعبة أسئلة, دوري أبطال أوروبا, كأس العالم, الدوري المصري, football quiz, football trivia game" />
+<meta name="author" content="Eng/M.Hany" />
 <meta name="theme-color" content="#050c17" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="LO2MA" />
+<link rel="canonical" href="https://mhany-dev.github.io/lo2ma/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="LO2MA quizzes" />
+<meta property="og:title" content="LO2MA quizzes — أسئلة كورة مع أصحابك" />
+<meta property="og:description" content="لعبة أسئلة كرة قدم لـ 2 إلى 10 لاعبين. 11 بطولة وأسئلة عن اللاعبين وأسئلة عامة، نقطة لكل إجابة صحيحة، شات، عربي/إنجليزي." />
+<meta property="og:url" content="https://mhany-dev.github.io/lo2ma/" />
+<meta property="og:image" content="https://mhany-dev.github.io/lo2ma/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="ar_EG" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="LO2MA quizzes — أسئلة كورة مع أصحابك" />
+<meta name="twitter:description" content="لعبة أسئلة كرة قدم لـ 2 إلى 10 لاعبين. 11 بطولة وأسئلة عن اللاعبين وأسئلة عامة، نقطة لكل إجابة صحيحة، شات بين اللاعبين." />
+<meta name="twitter:image" content="https://mhany-dev.github.io/lo2ma/og.png" />
 <link rel="manifest" href="manifest.webmanifest" />
-<link rel="apple-touch-icon" sizes="192x192" href="icon-192.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png" />
 <link rel="icon" href="data:image/png;base64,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" />
 <style>/* LO2MA quizzes — styles */
 
